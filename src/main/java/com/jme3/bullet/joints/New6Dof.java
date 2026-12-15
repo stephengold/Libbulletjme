@@ -413,7 +413,7 @@ public class New6Dof extends Constraint {
      * @return an enum value (not null)
      */
     public RotationOrder getRotationOrder() {
-        checkRotationOrder();
+        assert checkRotationOrder();
         assert rotationOrder != null;
         return rotationOrder;
     }

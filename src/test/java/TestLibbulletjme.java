@@ -1654,6 +1654,7 @@ public class TestLibbulletjme {
         space.addJoint(p2p);
 
         Assert.assertEquals(1, p2p.countEnds());
+        Assert.assertEquals(p2p.getRotationOrder(), RotationOrder.ZYX);
         Assert.assertTrue(p2p.checkRotationOrder());
         Utils.assertEquals(-4f, 0f, 0f, p2p.getPivotB(null), 0f);
 
@@ -1664,6 +1665,9 @@ public class TestLibbulletjme {
         space.update(1f);
         b.getMotionState().getLocation(location);
         Utils.assertEquals(-3.944f, -0.666f, 0f, location, 0.01f);
+
+        p2p.setRotationOrder(RotationOrder.XYZ);
+        Assert.assertEquals(p2p.getRotationOrder(), RotationOrder.XYZ);
     }
 
     /**
