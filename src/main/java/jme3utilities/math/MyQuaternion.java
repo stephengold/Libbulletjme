@@ -1,5 +1,5 @@
 /*
- Copyright (c) 2017-2024, Stephen Gold
+ Copyright (c) 2017-2026 Stephen Gold
  All rights reserved.
 
  Redistribution and use in source and binary forms, with or without
@@ -684,7 +684,8 @@ final public class MyQuaternion {
             } else {
                 what = description;
             }
-            logger.log(Level.SEVERE, "norm({0})={1}", new Object[]{what, norm});
+            logger.log(
+                    Level.SEVERE, "norm({0})={1}", new Object[] {what, norm});
             String message = String.format(
                     "norm(%s) must be within %f of 1.", what, tolerance);
             throw new IllegalArgumentException(message);

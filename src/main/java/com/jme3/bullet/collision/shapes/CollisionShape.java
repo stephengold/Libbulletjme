@@ -622,7 +622,7 @@ abstract public class CollisionShape extends NativePhysicsObject {
         if (!result) {
             logger.log(Level.WARNING,
                     "mismatch detected: shape={0} copy={1} native={2}",
-                    new Object[]{this, scale, storeVector});
+                    new Object[] {this, scale, storeVector});
         }
 
         return result;

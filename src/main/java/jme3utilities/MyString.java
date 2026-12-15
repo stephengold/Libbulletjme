@@ -1,5 +1,5 @@
 /*
- Copyright (c) 2013-2023, Stephen Gold
+ Copyright (c) 2013-2026 Stephen Gold
  All rights reserved.
 
  Redistribution and use in source and binary forms, with or without
@@ -226,7 +226,7 @@ final public class MyString {
     public static String removeSuffix(String input, String suffix) {
         Validate.nonNull(suffix, "suffix");
         if (!input.endsWith(suffix)) {
-            logger.log(Level.SEVERE, "input={0}, suffix={1}", new Object[]{
+            logger.log(Level.SEVERE, "input={0}, suffix={1}", new Object[] {
                 quote(input), quote(suffix)
             });
             throw new IllegalArgumentException("input must end with suffix.");
